@@ -79,7 +79,7 @@ a walkthrough of my cyberops ctf challenge, covering command injection and privi
   <img src="https://img.shields.io/badge/node.js-00d9ff?style=flat-square&logo=nodedotjs&logoColor=101820" alt="node.js" />
   <img src="https://img.shields.io/badge/express-00d9ff?style=flat-square&logo=express&logoColor=101820" alt="express" />
   <img src="https://img.shields.io/badge/mysql-00d9ff?style=flat-square&logo=mysql&logoColor=101820" alt="mysql" />
-  <img src="https://img.shields.io/badge/Penetration_Testing-Kali_Linux-blue?style=for-the-badge&logo=kalilinux" alt="cybersec" />
+  <img src="https://img.shields.io/badge/cybersec-kali_linux-00d9ff?style=flat-square&logo=kalilinux&logoColor=101820" alt="cybersecurity and kali linux" />
 </p>
 
 ## open to freelance
