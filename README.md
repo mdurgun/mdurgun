@@ -1,90 +1,94 @@
 <div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:080b12,100:00d9ff&height=210&section=header&text=mdurgun&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=web%20development%20%7C%20automation%20%7C%20cybersecurity&descAlignY=60&descSize=16"
+    width="100%"
+    alt="mdurgun — web development, automation, cybersecurity"
+  />
 
-# mdurgun
+  <p>
+    <strong>freelance web developer · backend · python automation</strong>
+  </p>
 
-### freelance web developer · backend · python automation · cybersecurity
-
-<code>mdurgun@sec:~$ build --secure --automate</code>
-
-<br />
-
-<a href="https://omniadijital.com.tr">
-  <img src="https://img.shields.io/badge/website-omnia_dijital-00d9ff?style=for-the-badge&labelColor=101820" alt="omnia dijital" />
-</a>
-<a href="https://medium.com/@muh4mmetdurgun/cyberops-ctf-write-up-from-command-injection-to-root-privileges-0215cce51c85">
-  <img src="https://img.shields.io/badge/medium-ctf_write--up-00d9ff?style=for-the-badge&labelColor=101820" alt="medium ctf write-up" />
-</a>
-<a href="https://orcid.org/0009-0006-4670-1402">
-  <img src="https://img.shields.io/badge/orcid-profile-00d9ff?style=for-the-badge&labelColor=101820" alt="orcid profile" />
-</a>
-
+  <p>
+    <a href="https://omniadijital.com.tr">
+      <img src="https://img.shields.io/badge/omnia_dijital-website_%26_projects-00d9ff?style=for-the-badge&labelColor=101820" alt="omnia dijital" />
+    </a>
+    <a href="https://github.com/mdurgun?tab=repositories">
+      <img src="https://img.shields.io/badge/github-selected_projects-00d9ff?style=for-the-badge&labelColor=101820" alt="github projects" />
+    </a>
+  </p>
 </div>
 
 ---
 
-## about
+## hey, i'm mdurgun
 
-i build websites, backend features, automation tools, and practical software.
+i build websites, backend features, and automation tools. with **omnia dijital**, a small freelance collaboration with a friend, i work on web and software projects from idea to delivery.
 
-through **omnia dijital**, my friend and i take on web and software projects on a freelance basis. i also explore cybersecurity through hands-on labs and ctf challenges, and document what i learn.
+i’m also interested in cybersecurity. i learn by building tools, working through labs, and documenting ctf challenges.
 
-## services
+## what i can help with
 
-- website and web application development
-- backend features and integrations
+- business websites and web applications
+- backend features, APIs, and integrations
 - python scripts and workflow automation
-- custom software and command-line tools
-- website maintenance and improvements
+- custom tools for repetitive tasks
+- updates and improvements to existing websites
 
-## selected projects
+## selected work
 
 ### [cyberops command center](https://github.com/mdurgun/cyberops-command-center)
+**a local demo of a security operations platform**
 
-a portfolio soc platform for collecting security events, correlating suspicious activity, managing incidents, and tracking vulnerabilities and threat intelligence.
+collects and normalizes security events, correlates suspicious activity, and tracks incidents, vulnerabilities, and threat intelligence. the project includes sample data and a demo setup you can run locally.
 
-**stack:** ejs · javascript
-
-### [gatehound](https://github.com/mdurgun/GateHound)
-
-a lightweight python tcp port scanner for learning about network services and authorized security testing.
-
-**stack:** python · sockets
+`javascript` · `ejs` · `soc workflows`
 
 ### [zabıta denetim sistemi](https://github.com/mdurgun/zabita-denetim-sistemi)
+**a web application with public and admin areas**
 
-a web application with public and admin areas, built around a database-backed inspection workflow.
+built as a database-backed inspection system, with separate entry points for citizens and administrators.
 
-**stack:** node.js · express · ejs · mysql · gemini api
+`node.js` · `express` · `ejs` · `mysql` · `gemini api`
 
 ### [exchange automation cli](https://github.com/mdurgun/exchange-automation-cli)
+**a python demo for fetching exchange rates**
 
-a demo that fetches usd, eur, and gbp exchange rates from the central bank of the republic of türkiye and parses the xml data.
+fetches usd, eur, and gbp rates from the central bank of the republic of türkiye and parses the returned xml data.
 
-**stack:** python · xml
+`python` · `xml` · `automation`
 
-## featured write-up
+## web projects
+
+i work on websites and small software projects through **omnia dijital**.
+
+**looking for a website or automation solution?**  
+[visit omnia dijital](https://omniadijital.com.tr)
+
+## cybersecurity notes
 
 ### [cyberops ctf write-up: from command injection to root privileges](https://medium.com/@muh4mmetdurgun/cyberops-ctf-write-up-from-command-injection-to-root-privileges-0215cce51c85)
 
-a walkthrough of a cyberops challenge covering command injection and privilege escalation.
+a walkthrough of my cyberops ctf challenge, covering command injection and privilege escalation.
 
-## technologies
+## tools i use
 
 <p>
   <img src="https://img.shields.io/badge/python-00d9ff?style=flat-square&logo=python&logoColor=101820" alt="python" />
   <img src="https://img.shields.io/badge/javascript-00d9ff?style=flat-square&logo=javascript&logoColor=101820" alt="javascript" />
   <img src="https://img.shields.io/badge/node.js-00d9ff?style=flat-square&logo=nodedotjs&logoColor=101820" alt="node.js" />
+  <img src="https://img.shields.io/badge/express-00d9ff?style=flat-square&logo=express&logoColor=101820" alt="express" />
   <img src="https://img.shields.io/badge/mysql-00d9ff?style=flat-square&logo=mysql&logoColor=101820" alt="mysql" />
 </p>
 
-## freelance
+## open to freelance
 
-**open to freelance projects** in web development, backend work, and automation.
+available for web development, backend, and python automation projects.
 
 for project inquiries, visit [omnia dijital](https://omniadijital.com.tr).
 
 ---
 
 <div align="center">
-  <sub>building useful things · automating repetitive work · learning through ctf</sub>
+  <code>mdurgun@sec:~$ keep_building</code>
 </div>
