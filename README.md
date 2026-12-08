@@ -47,6 +47,14 @@ It combines a multilingual web workbench, encrypted browser-local workspace stor
 
 `JavaScript` · `HTML/CSS` · `Python` · `GitHub Pages` · `security research`
 
+### [BountyOps Browser Companion — browser extension](https://github.com/mdurgun/bountyops-browser-companion)
+
+I also built a Manifest V3 companion for the workbench. It turns a sanitized browser-page reference into a BountyOps asset or finding note, ready to copy or import.
+
+**[View the extension project](https://github.com/mdurgun/bountyops-browser-companion)**
+
+`JavaScript` · `Manifest V3` · `browser extensions`
+
 ## selected work
 
 ### [cyberops command center](https://github.com/mdurgun/cyberops-command-center)
