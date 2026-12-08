@@ -35,6 +35,18 @@ i’m also interested in cybersecurity. i learn by building tools, working throu
 - custom tools for repetitive tasks
 - updates and improvements to existing websites
 
+## ⭐ Featured project
+
+### [BountyOps — security research workbench](https://github.com/mdurgun/bountyops)
+
+I created BountyOps to bring authorized bug bounty research into one clear workflow: define program scope, organize target assets, review scanner output, validate findings, and prepare structured reports.
+
+It combines a multilingual web workbench, encrypted browser-local workspace storage, an optional scope-aware local scanner runner, and a browser companion for capturing sanitized page references.
+
+**[Open the live workspace](https://mdurgun.github.io/bountyops/) · [View the source code](https://github.com/mdurgun/bountyops)**
+
+`JavaScript` · `HTML/CSS` · `Python` · `GitHub Pages` · `security research`
+
 ## selected work
 
 ### [cyberops command center](https://github.com/mdurgun/cyberops-command-center)
