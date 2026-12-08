@@ -49,11 +49,11 @@ It combines a multilingual web workbench, encrypted browser-local workspace stor
 
 ### [BountyOps Browser Companion — browser extension](https://github.com/mdurgun/bountyops-browser-companion)
 
-I also built a Manifest V3 companion for the workbench. It turns a sanitized browser-page reference into a BountyOps asset or finding note, ready to copy or import.
+I also built a Manifest V3 companion for the workbench. It checks locally saved hostname scope rules, captures selected text or a visible screenshot only on request, and exports a sanitized research note or BountyOps-compatible JSON. It does not run scanners or send requests to targets.
 
 **[View the extension project](https://github.com/mdurgun/bountyops-browser-companion)**
 
-`JavaScript` · `Manifest V3` · `browser extensions`
+`JavaScript` · `Manifest V3` · `scope-aware capture` · `browser extensions`
 
 ## selected work
 
